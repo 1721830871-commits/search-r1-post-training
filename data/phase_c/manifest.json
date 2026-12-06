@@ -1,0 +1,22 @@
+{
+  "conditions": [
+    "complete",
+    "missing",
+    "irrelevant_removed"
+  ],
+  "frozen_test_modified": false,
+  "limitation": "Document counts match exactly; semantic candidates and BM25 rankings are not guaranteed identical. Controlled diagnostic, not a new benchmark or test extension.",
+  "source_file_sha256": {
+    "data/corpus.jsonl": "b9a93dd01a00a9b4b63c8a7fae16bb4660f89048a3b0dd340bc12b6bfde67c40",
+    "data/pairs.jsonl": "f322a907c1bdd173dce777e386c423b6562ce837bea48936311ab5e52527ae56"
+  },
+  "source_frozen_manifest_sha256": "26c13c67bafef0d83c6cd9705c679d3914b33e28015c8e3fc1879bcd2594f427",
+  "source_pairs": 18,
+  "splits": {
+    "dev": 6,
+    "train": 12
+  },
+  "uses_model_inference": false,
+  "variants": 54,
+  "variants_sha256": "5d341781e5fd1085f090e12bf10cbbdcc6dffbb82b6e6a70c25933ce5fcf33e6"
+}

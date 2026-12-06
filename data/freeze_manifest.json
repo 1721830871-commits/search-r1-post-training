@@ -1,0 +1,12 @@
+{
+  "scope": "Published train and development examples",
+  "split_pair_counts": {
+    "train": 12,
+    "dev": 6
+  },
+  "file_hashes": {
+    "corpus.jsonl": "b9a93dd01a00a9b4b63c8a7fae16bb4660f89048a3b0dd340bc12b6bfde67c40",
+    "pairs.jsonl": "f322a907c1bdd173dce777e386c423b6562ce837bea48936311ab5e52527ae56",
+    "source_observations.jsonl": "a987fb7f5bc1def821d1b64a82c1ab141979fd785f787a42bd0d0536ddba5e5c"
+  }
+}

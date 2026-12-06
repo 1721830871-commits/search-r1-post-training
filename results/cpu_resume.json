@@ -1,0 +1,18 @@
+{
+  "model": "SmolLM2-135M-Instruct",
+  "device": "cpu",
+  "continuous_groups": 4,
+  "restart_after_groups": 2,
+  "optimizer_steps_at_pause": 1,
+  "optimizer_steps_at_end": 3,
+  "resume_changed_weights": true,
+  "raw_rollouts_exact_equal": true,
+  "maximum_absolute_error_by_state_component": {
+    "model": 0.0,
+    "optimizer": 0.0,
+    "rng": 0.0,
+    "scheduler": 0.0,
+    "initial_hash": 0.0,
+    "progress_excluding_time": 0.0
+  }
+}
